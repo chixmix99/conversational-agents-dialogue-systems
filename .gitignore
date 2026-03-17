@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# macOS archive junk
+__MACOSX/
+
+# IDE (optional; remove these lines if you want to track .cursor)
+.cursor/
+
+# Large files (GitHub 100MB limit; see README for how to obtain these)
+*.pth
+enwiki_2020_intro_only.zip
+enwiki_2020_intro_only/
+CA_data.zip
+DA_data.zip
+experimental_data_v1.json.zip
+experimental_data.json
+
+# Large data (over or near 100MB GitHub limit)
+glove.6B.50d.txt
+final_pairs_v21.pkl
+retrieval.zip
